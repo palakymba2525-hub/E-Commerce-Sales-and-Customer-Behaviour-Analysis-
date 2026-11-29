@@ -21,7 +21,7 @@ Tools Used
 
 Power BI Dashboard
 
-"E-Commerce Dashboard" (Dashboard.png)
+![E-Commerce Dashboard](Dashboard.png)
 
 Key Performance Indicators
 
